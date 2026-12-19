@@ -1,0 +1,115 @@
+export const PRODUCTS = [
+  {
+    id: 'bananas',
+    name: 'Fresh Bananas',
+    weight: '1 kg',
+    price: '₹48',
+    originalPrice: '₹60',
+    discount: '-20%',
+    imageUrl: '/assets/products/fresh-bananas@2x.png',
+    category: 'fruits-vegetables',
+    isBestSeller: true,
+  },
+  {
+    id: 'apples',
+    name: 'Red Apples',
+    weight: '1 kg',
+    price: '₹153',
+    originalPrice: '₹180',
+    discount: '-15%',
+    imageUrl: '/assets/products/red-apples@2x.png',
+    category: 'fruits-vegetables',
+    isBestSeller: true,
+  },
+  {
+    id: 'spinach',
+    name: 'Organic Spinach',
+    weight: '200 g',
+    price: '₹30',
+    originalPrice: '₹40',
+    discount: '-25%',
+    imageUrl: '/assets/products/organic-spinach@2x.png',
+    category: 'fruits-vegetables',
+    isBestSeller: true,
+  },
+  {
+    id: 'milk',
+    name: 'Amul Fresh Milk',
+    weight: '1 L',
+    price: '₹66',
+    originalPrice: null,
+    discount: null,
+    imageUrl: '/assets/products/amul-milk@2x.png',
+    category: 'dairy-eggs',
+    isBestSeller: true,
+  },
+  {
+    id: 'bread',
+    name: 'Multigrain Bread',
+    weight: '400 g',
+    price: '₹56',
+    originalPrice: '₹80',
+    discount: '-30%',
+    imageUrl: '/assets/products/multigrain-bread@2x.png',
+    category: 'bakery',
+    isBestSeller: true,
+  },
+  {
+    id: 'eggs',
+    name: 'Farm Eggs',
+    weight: '12 pcs',
+    price: '₹96',
+    originalPrice: '₹120',
+    discount: '-20%',
+    imageUrl: '/assets/products/farm-eggs@2x.png',
+    category: 'dairy-eggs',
+    isBestSeller: true,
+  },
+]
+
+export const productDetails = {
+  bananas: {
+    description:
+      'Naturally sweet and rich in essential nutrients, our fresh bananas are perfect for snacking, smoothies, and healthy recipes.',
+    pack: '1 kg (Approx. 5-6 pieces)',
+    storage: 'Keep at room temperature in a cool, dry place.',
+    benefits: [
+      'Naturally sweet',
+      'Easy to peel and pack',
+      'Great for smoothies, baking and snacking',
+    ],
+    gallery: [
+      'banana-main.png',
+      'banana-sliced.png',
+      'banana-peeled.png',
+      'banana-bunch.png',
+    ],
+  },
+  apples: {
+    description:
+      'Crisp red apples with a sweet bite. Slice into salads or enjoy fresh.',
+    storage: 'Refrigerate for freshness.',
+    benefits: ['Crisp texture', 'Ready for lunchboxes', 'Enjoy fresh or baked'],
+  },
+  spinach: {
+    description: 'Tender organic spinach leaves for salads, sabzis and dal.',
+    storage: 'Keep refrigerated and wash before use.',
+    benefits: ['Tender leaves', 'Quick to prepare', 'Enjoy raw or cooked'],
+  },
+  milk: {
+    description:
+      'Amul Fresh Milk for breakfast cereal, tea and everyday cooking.',
+    storage: 'Follow the storage instructions on the pack.',
+    benefits: ['Convenient litre pack', 'For drinks and cooking'],
+  },
+  bread: {
+    description: 'A multigrain loaf for toast, breakfast and sandwiches.',
+    storage: 'Keep sealed in a cool, dry place.',
+    benefits: ['Multigrain loaf', 'Ideal for toast and sandwiches'],
+  },
+  eggs: {
+    description: 'A dozen farm eggs for breakfast, baking and everyday meals.',
+    storage: 'Keep refrigerated.',
+    benefits: ['Pack of twelve', 'Versatile for cooking and baking'],
+  },
+}
